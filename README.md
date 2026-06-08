@@ -1,3 +1,2 @@
 # Hello
-Hello praveen
-sample app
+hi praveen 
